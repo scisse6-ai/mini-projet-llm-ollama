@@ -1,7 +1,7 @@
 """Configuration centrale de l'application."""
 
 OLLAMA_BASE_URL = "http://localhost:11434"
-DEFAULT_MODEL = "llama3.2"
+DEFAULT_MODEL = "qwen3.5:2b"
 DEFAULT_TEMPERATURE = 0.7
 REQUEST_TIMEOUT = 120  # secondes
 
