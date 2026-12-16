@@ -25,8 +25,8 @@ mini-projet-llm-ollama/
 1. Installer Ollama : https://ollama.com/download
 2. Télécharger un modèle :
    ```bash
-   ollama pull llama3.2
-   ollama run llama3.2      # test dans le terminal
+   qwen3.5:2b
+   qwen3.5:2b  # test dans le terminal
    ```
 3. Cloner le dépôt et installer les dépendances :
    ```bash
