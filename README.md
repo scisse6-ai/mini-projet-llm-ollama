@@ -59,7 +59,8 @@ Un LLM prédit le mot (token) suivant à partir du contexte ; Ollama l'exécute 
 Vous pouvez changer de modèle (Mistral, Gemma…) depuis la barre latérale après un `ollama pull <modèle>`.
 
 ## Captures d'écran
-![Interface]<img width="1343" height="630" alt="Capture d’écran 2026-12-16 223939" src="https://github.com/user-attachments/assets/fd8b6725-6af2-440e-8e54-6c8e675be882" />
+![Interface]<img width="1343" height="630" alt="interface" src="https://github.com/user-attachments/assets/43010724-c1e1-4a6e-a363-ed2cb5e0cf6e" />
+
 
 
 
